@@ -18,12 +18,12 @@ const getLocalState = (key, defaultValue) => {
 export const AppProvider = ({ children }) => {
   // --- MOCK SEED DATA ---
   const initialUsers = [
-    { id: 'u1', name: 'Admin Principal', email: 'admin@pythonclasses.com', password: 'admin123', role: 'admin' },
-    { id: 'u2', name: 'Prof. Krishna Kumar', email: 'teacher@pythonclasses.com', password: 'teacher123', role: 'teacher' },
-    { id: 'u3', name: 'Aarav Sharma', email: 'student@pythonclasses.com', password: 'student123', role: 'student', class: 'Class 12', batch: 'Python Pro Batch', points: 120 },
-    { id: 'u4', name: 'Priya Patel', email: 'student2@pythonclasses.com', password: 'student123', role: 'student', class: 'Class 12', batch: 'Python Pro Batch', points: 250 },
-    { id: 'u5', name: 'Rohan Verma', email: 'student3@pythonclasses.com', password: 'student123', role: 'student', class: 'Class 11', batch: 'Core Python Batch', points: 180 },
-    { id: 'u6', name: 'Sneha Reddy', email: 'student4@pythonclasses.com', password: 'student123', role: 'student', class: 'Class 12', batch: 'Python Pro Batch', points: 90 }
+    { id: 'u1', name: 'Admin Principal', email: 'admin@krishnacoachinginstitute.com', password: 'admin123', role: 'admin' },
+    { id: 'u2', name: 'Prof. Krishna Kumar', email: 'teacher@krishnacoachinginstitute.com', password: 'teacher123', role: 'teacher' },
+    { id: 'u3', name: 'Aarav Sharma', email: 'student@krishnacoachinginstitute.com', password: 'student123', role: 'student', class: 'Class 12', batch: 'Python Pro Batch', points: 120 },
+    { id: 'u4', name: 'Priya Patel', email: 'student2@krishnacoachinginstitute.com', password: 'student123', role: 'student', class: 'Class 12', batch: 'Python Pro Batch', points: 250 },
+    { id: 'u5', name: 'Rohan Verma', email: 'student3@krishnacoachinginstitute.com', password: 'student123', role: 'student', class: 'Class 11', batch: 'Core Python Batch', points: 180 },
+    { id: 'u6', name: 'Sneha Reddy', email: 'student4@krishnacoachinginstitute.com', password: 'student123', role: 'student', class: 'Class 12', batch: 'Python Pro Batch', points: 90 }
   ];
 
   const initialCourses = [
@@ -162,7 +162,7 @@ export const AppProvider = ({ children }) => {
   ];
 
   const initialAnnouncements = [
-    { id: 'an1', title: 'Welcome to Python CLASSES!', content: 'Welcome students and faculty to our new portal. Please check the dashboard regularly for lecture schedules, notes, and quiz schedules.', date: '2026-06-10', sender: 'Admin Principal', targetRole: 'all' },
+    { id: 'an1', title: 'Welcome to Krishna Coaching Institute!', content: 'Welcome students and faculty to our new portal. Please check the dashboard regularly for lecture schedules, notes, and quiz schedules.', date: '2026-06-10', sender: 'Admin Principal', targetRole: 'all' },
     { id: 'an2', title: 'Upcoming Live Session on Decorators', content: 'Be ready for a live coding session tomorrow. We will learn closures and custom function decorator architectures.', date: '2026-06-13', sender: 'Prof. Krishna Kumar', targetRole: 'students' }
   ];
 

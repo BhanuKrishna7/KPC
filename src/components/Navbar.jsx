@@ -57,9 +57,9 @@ export default function Navbar() {
           </div>
           <div>
             <h2 style={{ fontSize: '1.25rem', fontWeight: '800', lineHeight: 1, letterSpacing: '-0.03em' }}>
-              Python <span style={{ color: 'var(--primary)' }}>CLASSES</span>
+              Krishna <span style={{ color: 'var(--primary)' }}>Coaching Institute</span>
             </h2>
-            <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>Krishna Coaching Institute</span>
+            <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>Premium Coaching & Programming Portal</span>
           </div>
         </div>
 

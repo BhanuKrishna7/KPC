@@ -73,7 +73,7 @@ export default function Auth() {
             <BookOpen size={32} />
           </div>
           <h1 style={{ fontSize: '2.25rem', fontWeight: '800', letterSpacing: '-0.05em', color: 'var(--secondary)' }}>
-            Python <span style={{ color: 'var(--primary)' }}>CLASSES</span>
+            Krishna <span style={{ color: 'var(--primary)' }}>Coaching Institute</span>
           </h1>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.95rem', marginTop: '0.25rem' }}>
             Premium Coaching & Programming Institute
@@ -252,7 +252,7 @@ export default function Auth() {
           </h3>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
             <button
-              onClick={() => handleQuickLogin('student@pythonclasses.com', 'student123')}
+              onClick={() => handleQuickLogin('student@krishnacoachinginstitute.com', 'student123')}
               className="btn btn-secondary btn-sm"
               style={{ justifyContent: 'flex-start', display: 'flex', width: '100%' }}
             >
@@ -263,7 +263,7 @@ export default function Auth() {
             </button>
 
             <button
-              onClick={() => handleQuickLogin('teacher@pythonclasses.com', 'teacher123')}
+              onClick={() => handleQuickLogin('teacher@krishnacoachinginstitute.com', 'teacher123')}
               className="btn btn-secondary btn-sm"
               style={{ justifyContent: 'flex-start', display: 'flex', width: '100%' }}
             >
@@ -274,7 +274,7 @@ export default function Auth() {
             </button>
 
             <button
-              onClick={() => handleQuickLogin('admin@pythonclasses.com', 'admin123')}
+              onClick={() => handleQuickLogin('admin@krishnacoachinginstitute.com', 'admin123')}
               className="btn btn-secondary btn-sm"
               style={{ justifyContent: 'flex-start', display: 'flex', width: '100%' }}
             >

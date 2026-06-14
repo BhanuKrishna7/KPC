@@ -43,11 +43,11 @@ function AppContent() {
       }}>
         <div style={{ maxWidth: '1280px', margin: '0 auto', display: 'flex', flexDirection: 'column', md: 'row', justifyContent: 'space-between', alignItems: 'center', gap: '1rem' }}>
           <div>
-            <strong style={{ color: 'white', fontSize: '1rem' }}>Python CLASSES</strong>
+            <strong style={{ color: 'white', fontSize: '1rem' }}>Krishna Coaching Institute</strong>
             <p style={{ marginTop: '0.25rem' }}>Empowering students through premium coding and OOPS foundations.</p>
           </div>
           <div>
-            &copy; {new Date().getFullYear()} Python CLASSES. All rights reserved.
+            &copy; {new Date().getFullYear()} Krishna Coaching Institute. All rights reserved.
           </div>
         </div>
       </footer>
